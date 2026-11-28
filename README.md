@@ -1,13 +1,16 @@
 # Welcome to Mabera [Hussein Adeiza Yunusa] Profile..
 
+**At a glance —** Web3 developer & security researcher, ~5.5 years (since 2021) ·
+**45 merged PRs across 28 public repos** (289 contributed) · 312 public repos · 64 followers · actively shipping.
+
 Infrastructure and protocol engineer. I work across **Rust** and **Go** on
 compilers, consensus clients and SDKs, and I run validator, node and prover
 infrastructure across a long list of networks. The contributions I'm proudest of
 are the small ones that are awkward in the reasoning — error paths, lifecycle
 bugs, feature-gating, rounding.
 
-I contribute upstream rather than only building my own things: **39 merged pull
-requests across 20 public repositories**, all tested against each project's own
+I contribute upstream rather than only building my own things: **45 merged pull
+requests across 28 public repositories**, all tested against each project's own
 suite and merged through its normal review process.
 
 ---
@@ -109,6 +112,9 @@ sanitation facility mapping for Nigeria: report broken boreholes, contaminated
 water points and open defecation sites in real time.
 
 ---
+
+All original work is under clear ownership — MIT, Apache-2.0, or unlicensed (author
+retains all rights); no copyleft on the authored projects.
 
 ## Validator, node and prover infrastructure
 
