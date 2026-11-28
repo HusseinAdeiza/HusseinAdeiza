@@ -1,6 +1,10 @@
 # Welcome to Mabera [Hussein Adeiza Yunusa] Profile..
 
-**At a glance —** Web3 developer & security researcher, ~5.5 years (since 2021) ·
+![Hussein Adeiza - Web3 Developer & Security Researcher](assets/banner.svg)
+
+![Rust](https://img.shields.io/badge/Rust-DEA584?style=for-the-badge&logo=rust&logoColor=fff) ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=fff) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=fff) ![Sui|Move](https://img.shields.io/badge/Sui%20%7C%20Move-311CDA?style=for-the-badge) ![Solana](https://img.shields.io/badge/Solana-9945FF?style=for-the-badge) ![Foundry](https://img.shields.io/badge/Foundry-F5A623?style=for-the-badge) ![Web3 Security](https://img.shields.io/badge/Web3%20Security-14b8a6?style=for-the-badge&logo=security&logoColor=fff) ![Open to Work](https://img.shields.io/badge/Open%20to%20Work-2ea44f?style=for-the-badge&logo=github&logoColor=fff)
+
+**At a glance —** ~5.5 years (since 2021) ·
 **45 merged PRs across 28 public repos** (289 contributed) · 312 public repos · 64 followers · actively shipping.
 
 Infrastructure and protocol engineer. I work across **Rust** and **Go** on
